@@ -21,42 +21,4 @@ export default function App() {
     </Box>
   )
 }
-        <div className="profile">
-          <img src="/imagen/foto.jpg" alt="Foto de Nahuel Montenegro" />
-          <div className="contact-card">
-            <ul>
-              <li>Apellido: Montenegro</li>
-              <li>Contacto: 3424219063</li>
-              <li>Domicilio: Santa Fe / Santo Tomé</li>
-              <li>Estado Civil: Soltero</li>
-              <li>Fecha de Nacimiento: 09/09/1995</li>
-              <li>Nacionalidad: Argentina</li>
-            </ul>
-          </div>
-        </div>
 
-        <div className="form-area">
-          <h2>Formulario de Contacto</h2>
-          <form onSubmit={handleSubmit} aria-label="Formulario de contacto">
-            <label htmlFor="name">Nombre:</label>
-            <input id="name" value={name} onChange={e => setName(e.target.value)} />
-
-            <label htmlFor="email">Mail:</label>
-            <input id="email" type="email" value={email} onChange={e => setEmail(e.target.value)} />
-
-            <label htmlFor="message">Mensaje:</label>
-            <textarea id="message" value={message} onChange={e => setMessage(e.target.value)} />
-
-            <button type="submit">Enviar</button>
-          </form>
-          {status && <p className="status">{status}</p>}
-
-          <footer className="profile-footer">
-            <h3>LinkedIn</h3>
-            <a href="https://www.linkedin.com/in/nahuel-montenegro-58378b1b3" target="_blank" rel="noopener noreferrer">Mi perfil</a>
-          </footer>
-        </div>
-      </main>
-    </div>
-  )
-}
