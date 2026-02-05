@@ -1,8 +1,6 @@
 import React, { useCallback } from 'react'
 import { Routes, Route } from 'react-router-dom'
 import { Box } from '@chakra-ui/react'
-import Particles from 'react-tsparticles'
-import { loadFull } from 'tsparticles'
 import MainLayout from './layouts/MainLayout'
 import Home from './pages/Home'
 import About from './pages/About'
@@ -35,8 +33,7 @@ export default function App() {
   }
 
   return (
-    <Box minH="100vh">
-      <Particles id="tsparticles" init={particlesInit} options={particlesOptions} style={{ position: 'fixed', inset: 0, zIndex: 0 }} />
+    <Box minH="100vh" bgGradient="linear(to-br, teal.50, white)">
       <MainLayout>
         <Box position="relative" zIndex={1}>
           <Routes>
