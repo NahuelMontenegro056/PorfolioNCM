@@ -21,33 +21,6 @@ export default function App() {
     </Box>
   )
 }
-import React, { useState } from 'react'
-
-export default function App() {
-  const [name, setName] = useState('')
-  const [email, setEmail] = useState('')
-  const [message, setMessage] = useState('')
-  const [status, setStatus] = useState('')
-
-  function handleSubmit(e) {
-    e.preventDefault()
-    if (!name.trim() || !email.trim() || !message.trim()) {
-      setStatus('Por favor, complete todos los campos.')
-      return
-    }
-    setStatus('Gracias por contactarme!')
-    setName('')
-    setEmail('')
-    setMessage('')
-  }
-
-  return (
-    <div className="container">
-      <header>
-        <h1>Hola! Mi nombre es Nahuel</h1>
-      </header>
-
-      <main className="main-grid">
         <div className="profile">
           <img src="/imagen/foto.jpg" alt="Foto de Nahuel Montenegro" />
           <div className="contact-card">
