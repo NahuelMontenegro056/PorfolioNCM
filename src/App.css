@@ -1,0 +1,24 @@
+:root{
+  --accent: #0bb9b9;
+  --dark: #2a7c7c;
+}
+*{box-sizing: border-box}
+body{font-family: Arial, sans-serif; margin:0; background:#f0f0f0}
+.container{max-width:1200px;margin:0 auto;padding:12px}
+header{background:var(--dark);color:#fff;padding:12px;text-align:center}
+.main-grid{display:flex;gap:20px;align-items:flex-start;margin-top:20px}
+.profile{flex:1;min-width:240px}
+.profile img{width:100%;max-width:300px;border-radius:6px;display:block}
+.contact-card{background:rgba(0,0,0,0.1);padding:12px;margin-top:10px;border-radius:6px}
+.form-area{flex:2;background-image: url('/imagen/descarga.jpeg');background-size:cover;padding:20px;border-radius:6px;box-shadow:0 0 10px rgba(0,0,0,0.2)}
+.form-area form{display:flex;flex-direction:column;gap:8px;max-width:500px}
+label{color:#fff}
+input,textarea{padding:10px;border-radius:6px;border:none}
+button{background:var(--accent);color:#fff;padding:10px;border:none;border-radius:6px;cursor:pointer}
+.status{margin-top:8px;color:#0b8}
+.profile-footer{margin-top:18px;color:#fff}
+
+@media (max-width:800px){
+  .main-grid{flex-direction:column}
+  .form-area{background-image:none;background:linear-gradient(180deg,rgba(0,0,0,0.6),rgba(0,0,0,0.3))}
+}
